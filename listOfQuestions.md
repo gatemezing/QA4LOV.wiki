@@ -41,7 +41,7 @@ Q7- **What are the contributors of [vocab]**
 Q8- **What are the versions of [vocab]** 
  Example: schema version  
  property: `dcat#distribution`  
- Status: *DONE*  
+ Status: **DONE**  
 
 Q9- **What are the languages of [vocab]**  
  Example: what are the languages of dcat?  
