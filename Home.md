@@ -1,5 +1,6 @@
 Welcome to the QA4LOV wiki!
 
 -[List of questions handle by QA4LOV](https://github.com/gatemezing/QA4LOV/wiki/listOfQuestions)  
--[QA4LOV Architecture](https://github.com/gatemezing/QA4LOV/blob/master/qa4lov-archi.pdf)
+-[QA4LOV Architecture](https://github.com/gatemezing/QA4LOV/blob/master/qa4lov-archi.pdf)  
+-[QA4LOV ask question sample](http://)
 
