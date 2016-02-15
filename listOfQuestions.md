@@ -2,41 +2,41 @@
 
 Here we list the type of questions in natural language handle by the system. 
 
-1- **What is [vocab]**   
+Q1- **What is [vocab]**   
   Example: `What is prov?`   
   property: `dcterms:description`  
   **ISSUE**: some vocab prefixes don't show up  
   Status: **DONE**
 
-2- **Where is [vocab] from?**   
- example: where is foaf from? answer: http://google.com/+DanBrickley
- same As "Who publish [vocab]"
- property: dcterms:publisher
- Status: DONE  
+Q2- **Where is [vocab] from?**   
+ Example: where is foaf from? [answer](http://google.com/+DanBrickley)    
+ same As: `"Who publish [vocab]"`   
+ property: `dcterms:publisher`
+ Status: **DONE**  
 
-3- **How old is [vocab]**  
- example: How old is prov
- Answer: 3 years old.
- Status: DONE
+Q3- **How old is [vocab]**  
+ Example: How old is prov  
+ Answer: 3 years old.  
+ Status: **DONE**  
 
-4- **When was [vocab] release?**  
- Example: When was voaf release?
- Answer: 2011-03-11
- Status: DONE
+Q4- **When was [vocab] release?**  
+ Example: When was voaf release?  
+ Answer: 2011-03-11  
+ Status: **DONE**
 
-5- What are the contributors of [vocab]
- Example: contributors of adms
- Status: DONE
+Q5- **What are the contributors of [vocab]**  
+ Example: contributors of adms  
+ Status: **DONE**  
 
-6- When is/was [vocab] last update?
- Example: when was foaf last update
- Answer: 2014-01-14
- Status: DONE
+6- **When is/was [vocab] last update?**  
+ Example: when was foaf last update  
+ Answer: `2014-01-14`  
+ Status: **DONE**    
 
-7- What are the contributors of [vocab]
+7- **What are the contributors of [vocab]** 
  Example: contributors of voaf
  Status: DONE
- ISSUE: Different URIs can point to same Name.
+ ISSUE: **Different URIs can point to same Name.**  
 
 8- What are the versions of [vocab]
  Example: schema version
