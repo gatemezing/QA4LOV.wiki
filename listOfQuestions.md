@@ -33,9 +33,9 @@ Q6- **When is/was [vocab] last update?**
  Answer: `2014-01-14`  
  Status: **DONE**    
 
-Q7- **What are the contributors of [vocab]** 
- Example: contributors of voaf
- Status: **DONE**  
+Q7- **What are the contributors of [vocab]**   
+ Example: contributors of voaf  
+ Status: **DONE**    
  ISSUE: **Different URIs can point to same Name.**  
 
 Q8- **What are the versions of [vocab]** 
@@ -81,7 +81,7 @@ Example: What is the title of foaf?
 Answer: `Friend of a Friend vocabulary`  
 Status: **DONE**  
 
-q15- **What is the category of [vocab]?**  
+Q15- **What is the category of [vocab]?**  
 Example: What is the category of dcterms?  
 Answer: `Metadata`  
 Status: **DONE**
