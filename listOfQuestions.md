@@ -28,64 +28,60 @@ Q5- **What are the contributors of [vocab]**
  Example: contributors of adms  
  Status: **DONE**  
 
-6- **When is/was [vocab] last update?**  
+Q6- **When is/was [vocab] last update?**  
  Example: when was foaf last update  
  Answer: `2014-01-14`  
  Status: **DONE**    
 
-7- **What are the contributors of [vocab]** 
+Q7- **What are the contributors of [vocab]** 
  Example: contributors of voaf
- Status: DONE
+ Status: **DONE**  
  ISSUE: **Different URIs can point to same Name.**  
 
-8- What are the versions of [vocab]
- Example: schema version
- use of the property dcat#distribution
- Status: DONE
+Q8- **What are the versions of [vocab]** 
+ Example: schema version  
+ property: `dcat#distribution`  
+ Status: *DONE*  
 
-9- What are the languages of [vocab]
- Example: what are the languages of dcat?
- Answer: 
-http://id.loc.gov/vocabulary/iso639-2/eng
-http://id.loc.gov/vocabulary/iso639-2/spa
-http://id.loc.gov/vocabulary/iso639-2/fra
-http://id.loc.gov/vocabulary/iso639-2/jpn
-http://id.loc.gov/vocabulary/iso639-2/ell
-http://id.loc.gov/vocabulary/iso639-2/ara
- Status: DONE
+Q9- **What are the languages of [vocab]**  
+ Example: what are the languages of dcat?  
+ [Answer:]
+http://id.loc.gov/vocabulary/iso639-2/eng,
+http://id.loc.gov/vocabulary/iso639-2/spa,
+http://id.loc.gov/vocabulary/iso639-2/fra,
+http://id.loc.gov/vocabulary/iso639-2/jpn,
+http://id.loc.gov/vocabulary/iso639-2/ell,
+http://id.loc.gov/vocabulary/iso639-2/ara  
+ Status: **DONE**  
 
-TODO: write a count version of this.
+Q10- **Where to find [vocab] documentation?**
+  -->homepage  
+Example: Where to find foaf documentation?  
+[Answer:](http://www.foaf-project.org/)  
+Status: **DONE**  
 
-
-10- Where to find [vocab] documentation?
-  -->homepage
-Example: Where to find foaf documentation?
-Answer: http://www.foaf-project.org/
-Status: DONE
-
-
-11- How many vocabularies reuse [vocab]?
-Example: How many vocabularies reuse adms?
-Answer: 18
-Status: DONE
+Q11- **How many vocabularies reuse [vocab]?**  
+Example: How many vocabularies reuse adms?  
+Answer: `18`  
+Status: **DONE**
 
 
-12- How many dataset use [vocab]?
-Example: How many datasets use adms?
-Answer: 3
-Status: DONE
+Q12- **How many dataset use [vocab]?**     
+Example: How many datasets use adms?  
+Answer: `3`  
+Status: **DONE**  
 
-13 - What is the namespace of [vocab]?
-Example: What is the namespace of dcterms?
-Answer: http://purl.org/dc/terms/
-Status: DONE
+Q13- **What is the namespace of [vocab]?**  
+Example: What is the namespace of dcterms?  
+[Answer:](http://purl.org/dc/terms/)  
+Status: **DONE**  
 
-14- What is the title of [vocab]?
-Example: What is the title of foaf?
-Answer: Friend of a Friend vocabulary
-Status: DONE
+Q14- **What is the title of [vocab]?**  
+Example: What is the title of foaf?  
+Answer: `Friend of a Friend vocabulary`  
+Status: **DONE**  
 
-15-What is the category of [vocab]?
-Example: What is the category of dcterms?
-Answer: Metadata
-Status: DONE
+q15- **What is the category of [vocab]?**  
+Example: What is the category of dcterms?  
+Answer: `Metadata`  
+Status: **DONE**
